@@ -4,6 +4,9 @@ settings:
   autoInstallPeers: true
   excludeLinksFromLockfile: false
 
+overrides:
+  '@josegalre/opencode-plugin-antigravity-acp@0.18.0-subagents.1': https://codeload.github.com/cemarta7/opencode-plugin-antigravity-acp/tar.gz/f0c399a49192b9de6bb349e7a0b12aa62de8f95e
+
 importers:
 
   .:
@@ -25,8 +28,8 @@ importers:
         specifier: 0.2.2
         version: 0.2.2(b802cf3fcdf6d2b78092345edcaa11b1)
       '@josegalre/opencode-plugin-antigravity-acp':
-        specifier: 0.18.0
-        version: 0.18.0
+        specifier: https://codeload.github.com/cemarta7/opencode-plugin-antigravity-acp/tar.gz/f0c399a49192b9de6bb349e7a0b12aa62de8f95e
+        version: https://codeload.github.com/cemarta7/opencode-plugin-antigravity-acp/tar.gz/f0c399a49192b9de6bb349e7a0b12aa62de8f95e
       '@openchamber/sdk':
         specifier: 2.11.2
         version: 2.11.2
@@ -47,7 +50,7 @@ importers:
         version: 8.74.0(@typescript-eslint/parser@8.75.0(eslint@10.16.0)(typescript@6.0.3))(eslint@10.16.0)(typescript@6.0.3)
       '@vitest/coverage-v8':
         specifier: 5.1.2
-        version: 5.1.2(@vitest/browser@5.1.2)(vite@8.4.2(@types/node@26.6.12)(yaml@2.9.1))(vitest@5.1.2)
+        version: 5.1.2(@vitest/browser@5.1.2)(vitest@5.1.2)
       cspell:
         specifier: 10.7.0
         version: 10.7.0
@@ -585,9 +588,9 @@ packages:
       globals:
         optional: true
 
-  '@josegalre/opencode-plugin-antigravity-acp@0.18.0':
-    resolution: {integrity: sha512-PXLgTiPGc1WLRSdX0/kWKbxfRSSoh8VSgfFRN+YemIpohiDnCTVQDxix+IE9DEwa3520aQG+3ITshH9GbUBrnQ==}
-    engines: {node: '>=26.13.1', pnpm: '>=12.16.1'}
+  '@josegalre/opencode-plugin-antigravity-acp@https://codeload.github.com/cemarta7/opencode-plugin-antigravity-acp/tar.gz/f0c399a49192b9de6bb349e7a0b12aa62de8f95e':
+    resolution: {gitHosted: true, integrity: sha512-TlVcnI/hlFJ9FD+UBPbn1JJIZyF8x2gG4faGhVyTZn2FEIJnwtJQ9Ac1iQ2mB7p9NlmnRRM3jnEOp6/y5i/i4A==, tarball: https://codeload.github.com/cemarta7/opencode-plugin-antigravity-acp/tar.gz/f0c399a49192b9de6bb349e7a0b12aa62de8f95e}
+    version: 0.18.0-subagents.1
 
   '@jridgewell/gen-mapping@0.3.13':
     resolution: {integrity: sha512-2kkt/7niJ6MgEPxF0bYdQ6etZaA+fQvDcLKckhy1yIQOzaoKjBBjSj63/aLVjYE3qhRt5dvM+uUyfCg6UKCBbA==}
@@ -2276,138 +2279,6 @@ packages:
     resolution: {integrity: sha512-lZJDB8ekFEoJtlzAyNZnUXcMYT+bXeLvC4IwVJf4J1rCUfDlMPphEVPzj9b7ysEJqIglwP5qS92CXFqDCg5VxA==}
     engines: {node: '>=18'}
 
-  node@runtime:26.15.0:
-    resolution:
-      type: variations
-      variants:
-        - resolution:
-            archive: tarball
-            bin:
-              node: bin/node
-            integrity: sha256-LU4Gkh/r0e4TVq96a/sqVrJaGKZIqJ1gQebfvic4DMo=
-            type: binary
-            url: https://nodejs.org/download/release/v26.15.0/node-v26.15.0-aix-ppc64.tar.gz
-          targets:
-            - cpu: ppc64
-              os: aix
-        - resolution:
-            archive: tarball
-            bin:
-              node: bin/node
-            integrity: sha256-beYi3hCtG9ZqJdbV2c7wmq/JuZhaeeg9+g1S8Mk75AY=
-            type: binary
-            url: https://nodejs.org/download/release/v26.15.0/node-v26.15.0-darwin-arm64.tar.gz
-          targets:
-            - cpu: arm64
-              os: darwin
-        - resolution:
-            archive: tarball
-            bin:
-              node: bin/node
-            integrity: sha256-TLe7LUdX8hFZNZWI00CnffMcYFWvSUjgiR3pEEdPfwY=
-            type: binary
-            url: https://nodejs.org/download/release/v26.15.0/node-v26.15.0-darwin-x64.tar.gz
-          targets:
-            - cpu: x64
-              os: darwin
-        - resolution:
-            archive: tarball
-            bin:
-              node: bin/node
-            integrity: sha256-f+6DmyrE5fHtTPVsLkhLMX6cqOBreCn6ELpGWpglHmc=
-            type: binary
-            url: https://nodejs.org/download/release/v26.15.0/node-v26.15.0-linux-arm64.tar.gz
-          targets:
-            - cpu: arm64
-              os: linux
-        - resolution:
-            archive: tarball
-            bin:
-              node: bin/node
-            integrity: sha256-198gjx1DonnLzp6qnmOypXlFZALvJ/gIi2TYctXQQLw=
-            type: binary
-            url: https://nodejs.org/download/release/v26.15.0/node-v26.15.0-linux-ppc64le.tar.gz
-          targets:
-            - cpu: ppc64le
-              os: linux
-        - resolution:
-            archive: tarball
-            bin:
-              node: bin/node
-            integrity: sha256-GCuocbE0b8/d1D8JYRNUZMZpSGNmnYdvfoRjJWFsssQ=
-            type: binary
-            url: https://nodejs.org/download/release/v26.15.0/node-v26.15.0-linux-s390x.tar.gz
-          targets:
-            - cpu: s390x
-              os: linux
-        - resolution:
-            archive: tarball
-            bin:
-              node: bin/node
-            integrity: sha256-EYXA8MgeSuAPMHt4OyLWSxXp9rBIZm419NfBmYCO+CA=
-            type: binary
-            url: https://nodejs.org/download/release/v26.15.0/node-v26.15.0-linux-x64-musl.tar.gz
-          targets:
-            - cpu: x64
-              os: linux
-              libc: musl
-        - resolution:
-            archive: tarball
-            bin:
-              node: bin/node
-            integrity: sha256-pTH1wIFWgoUGyw2wKe8O1MRBFIKilhdjvLFAj/LbwMA=
-            type: binary
-            url: https://nodejs.org/download/release/v26.15.0/node-v26.15.0-linux-x64.tar.gz
-          targets:
-            - cpu: x64
-              os: linux
-        - resolution:
-            archive: zip
-            bin:
-              node: node.exe
-            integrity: sha256-vDFBlyUts1bZNvDj2cXm9/40QHadHjQ2CZTa6Zy98ys=
-            prefix: node-v26.15.0-win-arm64
-            type: binary
-            url: https://nodejs.org/download/release/v26.15.0/node-v26.15.0-win-arm64.zip
-          targets:
-            - cpu: arm64
-              os: win32
-        - resolution:
-            archive: zip
-            bin:
-              node: node.exe
-            integrity: sha256-h5QhpMT8THelXI4SrB4drbPE1KUiktidhqhTRoupf1M=
-            prefix: node-v26.15.0-win-x64
-            type: binary
-            url: https://nodejs.org/download/release/v26.15.0/node-v26.15.0-win-x64.zip
-          targets:
-            - cpu: x64
-              os: win32
-        - resolution:
-            archive: tarball
-            bin:
-              node: bin/node
-            integrity: sha256-BifWknLw9qXgOathgYhqWPthwqTwH3mIwEOTVREzAIw=
-            type: binary
-            url: https://unofficial-builds.nodejs.org/download/release/v26.15.0/node-v26.15.0-linux-arm64-musl.tar.gz
-          targets:
-            - cpu: arm64
-              os: linux
-              libc: musl
-        - resolution:
-            archive: tarball
-            bin:
-              node: bin/node
-            integrity: sha256-UzQB7aJdT1F9Zo0fk7xYbsoeEgyp1o+WZRj9QmjPo1I=
-            type: binary
-            url: https://unofficial-builds.nodejs.org/download/release/v26.15.0/node-v26.15.0-linux-x64-musl.tar.gz
-          targets:
-            - cpu: x64
-              os: linux
-              libc: musl
-    version: 26.15.0
-    hasBin: true
-
   node@runtime:26.15.1:
     resolution:
       type: variations
@@ -3415,9 +3286,7 @@ snapshots:
       eslint-plugin-zod: 5.4.0(eslint@10.16.0)(oxlint@1.98.0(vite-plus@1.11.0(@types/node@26.6.12)(@vitest/coverage-v8@5.1.2)(@vitest/ui@5.1.2)(happy-dom@21.0.4)(typescript@6.0.3)(yaml@2.9.1)))(zod@4.6.7)
       globals: 17.15.0
 
-  '@josegalre/opencode-plugin-antigravity-acp@0.18.0':
-    dependencies:
-      node: runtime:26.15.0
+  '@josegalre/opencode-plugin-antigravity-acp@https://codeload.github.com/cemarta7/opencode-plugin-antigravity-acp/tar.gz/f0c399a49192b9de6bb349e7a0b12aa62de8f95e': {}
 
   '@jridgewell/gen-mapping@0.3.13':
     dependencies:
@@ -3934,7 +3803,7 @@ snapshots:
     dependencies:
       '@blazediff/core': 1.10.0
       '@vitest/mocker': 5.1.2(@voidzero-dev/vite-plus-core@8.4.4000(@types/node@26.6.12)(typescript@6.0.3)(yaml@2.9.1))
-      '@vitest/ui': 5.1.2(vite@8.4.2(@types/node@26.6.12)(yaml@2.9.1))(vitest@5.1.2)
+      '@vitest/ui': 5.1.2(vitest@5.1.2)
       '@vitest/utils': 5.1.2
       magic-string: 1.4.5
       pngjs: 7.0.0
@@ -3952,7 +3821,7 @@ snapshots:
     dependencies:
       '@blazediff/core': 1.10.0
       '@vitest/mocker': 5.1.2(vite@8.4.2(@types/node@26.6.12)(yaml@2.9.1))
-      '@vitest/ui': 5.1.2(vite@8.4.2(@types/node@26.6.12)(yaml@2.9.1))(vitest@5.1.2)
+      '@vitest/ui': 5.1.2(vitest@5.1.2)
       '@vitest/utils': 5.1.2
       magic-string: 1.4.5
       pngjs: 7.0.0
@@ -3967,7 +3836,7 @@ snapshots:
       - vite
     optional: true
 
-  '@vitest/coverage-v8@5.1.2(@vitest/browser@5.1.2)(vite@8.4.2(@types/node@26.6.12)(yaml@2.9.1))(vitest@5.1.2)':
+  '@vitest/coverage-v8@5.1.2(@vitest/browser@5.1.2)(vitest@5.1.2)':
     dependencies:
       '@bcoe/v8-coverage': 1.0.2
       '@vitest/istanbul-lib-coverage': 2.1.1
@@ -3980,8 +3849,6 @@ snapshots:
       vitest: 5.1.2(@types/node@26.6.12)(@vitest/browser-preview@5.1.2)(@vitest/coverage-v8@5.1.2)(@vitest/ui@5.1.2)(happy-dom@21.0.4)(vite@8.4.2(@types/node@26.6.12)(yaml@2.9.1))
     optionalDependencies:
       '@vitest/browser': 5.1.2(vite@8.4.2(@types/node@26.6.12)(yaml@2.9.1))(vitest@5.1.2)
-    transitivePeerDependencies:
-      - vite
 
   '@vitest/istanbul-lib-coverage@2.1.1': {}
 
@@ -4020,7 +3887,7 @@ snapshots:
 
   '@vitest/spy@5.1.2': {}
 
-  '@vitest/ui@5.1.2(vite@8.4.2(@types/node@26.6.12)(yaml@2.9.1))(vitest@5.1.2)':
+  '@vitest/ui@5.1.2(vitest@5.1.2)':
     dependencies:
       '@vitest/utils': 5.1.2
       fflate: 0.8.4
@@ -4029,8 +3896,6 @@ snapshots:
       sirv: 3.0.2
       tinyrainbow: 3.2.0
       vitest: 5.1.2(@types/node@26.6.12)(@vitest/browser-preview@5.1.2)(@vitest/coverage-v8@5.1.2)(@vitest/ui@5.1.2)(happy-dom@21.0.4)(vite@8.4.2(@types/node@26.6.12)(yaml@2.9.1))
-    transitivePeerDependencies:
-      - vite
 
   '@vitest/utils@5.1.2':
     dependencies:
@@ -4879,8 +4744,6 @@ snapshots:
 
   node-releases@2.0.68: {}
 
-  node@runtime:26.15.0: {}
-
   node@runtime:26.15.1: {}
 
   object-deep-merge@2.0.1: {}
@@ -5273,8 +5136,8 @@ snapshots:
     optionalDependencies:
       '@types/node': 26.6.12
       '@vitest/browser-preview': 5.1.2(@voidzero-dev/vite-plus-core@8.4.4000(@types/node@26.6.12)(typescript@6.0.3)(yaml@2.9.1))(vitest@5.1.2)
-      '@vitest/coverage-v8': 5.1.2(@vitest/browser@5.1.2)(vite@8.4.2(@types/node@26.6.12)(yaml@2.9.1))(vitest@5.1.2)
-      '@vitest/ui': 5.1.2(vite@8.4.2(@types/node@26.6.12)(yaml@2.9.1))(vitest@5.1.2)
+      '@vitest/coverage-v8': 5.1.2(@vitest/browser@5.1.2)(vitest@5.1.2)
+      '@vitest/ui': 5.1.2(vitest@5.1.2)
       happy-dom: 21.0.4
     transitivePeerDependencies:
       - msw
@@ -5298,8 +5161,8 @@ snapshots:
     optionalDependencies:
       '@types/node': 26.6.12
       '@vitest/browser-preview': 5.1.2(@voidzero-dev/vite-plus-core@8.4.4000(@types/node@26.6.12)(typescript@6.0.3)(yaml@2.9.1))(vitest@5.1.2)
-      '@vitest/coverage-v8': 5.1.2(@vitest/browser@5.1.2)(vite@8.4.2(@types/node@26.6.12)(yaml@2.9.1))(vitest@5.1.2)
-      '@vitest/ui': 5.1.2(vite@8.4.2(@types/node@26.6.12)(yaml@2.9.1))(vitest@5.1.2)
+      '@vitest/coverage-v8': 5.1.2(@vitest/browser@5.1.2)(vitest@5.1.2)
+      '@vitest/ui': 5.1.2(vitest@5.1.2)
       happy-dom: 21.0.4
     transitivePeerDependencies:
       - msw

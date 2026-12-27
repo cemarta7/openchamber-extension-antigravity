@@ -14,6 +14,9 @@ minimumReleaseAgeExclude:
   - '@openchamber/*'
   - '@josegalre/*'
 
+overrides:
+  '@josegalre/opencode-plugin-antigravity-acp@0.18.0-subagents.1': https://codeload.github.com/cemarta7/opencode-plugin-antigravity-acp/tar.gz/f0c399a49192b9de6bb349e7a0b12aa62de8f95e
+
 saveExact: true
 
 savePrefix: ''

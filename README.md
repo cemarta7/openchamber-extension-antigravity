@@ -15,7 +15,7 @@
 
 Run the official Google Antigravity agent in OpenChamber, manage `agy` from the Antigravity panel, and see your
 quota in Usage and Work Status. The bundled
-[`@josegalre/opencode-plugin-antigravity-acp`](https://www.npmjs.com/package/@josegalre/opencode-plugin-antigravity-acp)
+[provider fork](https://github.com/cemarta7/opencode-plugin-antigravity-acp)
 connects OpenCode to `agy acp`. Antigravity runs the agent; OpenCode shows the conversation and provides tools.
 
 > This is an independent community project. It is not affiliated with, endorsed by or sponsored by Google.
@@ -37,7 +37,7 @@ connects OpenCode to `agy acp`. Antigravity runs the agent; OpenCode shows the c
 2. In OpenChamber 2.10.2 or later, open **Settings → Extensions** and add this Git URL for update notifications:
 
    ```text
-   https://github.com/JoseGalRe/openchamber-extension-antigravity.git#stable
+   https://github.com/cemarta7/openchamber-extension-antigravity.git#stable
    ```
 
    `stable` contains the unpacked release ZIP. Choose **Check for updates** and **Update** to install a newer
@@ -65,7 +65,7 @@ be on the `PATH` OpenCode runs with; without it `agy` still answers, with no Ope
 If `@josegalre/opencode-plugin-antigravity-acp` is also in your global `opencode.json` or in
 `~/.config/opencode/plugins/`, OpenCode runs that copy and skips the extension's as a duplicate plugin id: keep one of
 the two. OpenChamber's plugin settings expose `models`, `tools`, `toolsPromptMode`, `toolsPromptText`, `autoCompact`,
-`autoRetry`, `idleTimeout`, `catalogLimit`, `sidebar` and `command`. The defaults keep Gemini only, leave `autoRetry`
+`allowSubagents`, `autoRetry`, `idleTimeout`, `catalogLimit`, `sidebar` and `command`. The defaults keep Gemini only, leave `autoRetry`
 off, and find `agy` on OpenCode's `PATH`. For arrays (`args`, `excludeTools`), configure the npm package in OpenCode
 instead.
 `command` changes the provider executable only. The panel and quota reader use the CLI on the extension service host.
@@ -73,6 +73,12 @@ instead.
 To try [Context Mode and other editor tools](docs/terms.md#how-can-i-prefer-editor-tools), ask in an interactive
 Antigravity conversation: “Use Context Mode to index `docs/verified-facts.md` once, then search that source for
 the service timeout and the quota read. Quote only the relevant lines.” Check the tool calls in OpenChamber.
+
+### Delegating tasks
+
+In the Antigravity extension's OpenCode plugin settings, turn on **Allow subagents** (`allowSubagents`, off by
+default). Select an `antigravity/…` model for the child task. Each child runs through `agy acp` in its own session
+and uses your Antigravity quota. Background generation stays disabled. The upstream npm packages lack this option.
 
 ### Custom instructions
 

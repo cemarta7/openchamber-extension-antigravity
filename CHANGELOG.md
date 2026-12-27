@@ -1,5 +1,11 @@
 # openchamber-antigravity
 
+## 0.15.1
+
+### Patch Changes
+
+- This fork adds **Allow subagents** to the OpenCode plugin settings. Delegation is off by default.
+
 ## 0.15.0
 
 ### Minor Changes
